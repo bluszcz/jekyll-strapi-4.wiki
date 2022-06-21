@@ -1,4 +1,4 @@
-# jekyll-strap development 
+# jekyll-strapi development 
 
 ## Ruby's specific
 
