@@ -2,8 +2,9 @@
 
 ## Ruby's specific
 
-About good Monkey Patch: https://www.justinweiss.com/articles/3-ways-to-monkey-patch-without-making-a-mess/
-Gemfile: https://bundler.io/gemfile.html
+* *About good Monkey Patch*: https://www.justinweiss.com/articles/3-ways-to-monkey-patch-without-making-a-mess/
+* *Gemfile*: https://bundler.io/gemfile.html
+* *RDoc*: https://ruby.github.io/rdoc/
 
 ### Security 
 
